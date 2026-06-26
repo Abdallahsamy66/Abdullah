@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Gym.css">
+    <title>Body Gym</title>
+</head>
+<body>
+    <h1>Body Gym</h1>
+
+<div class="container">
+    <form action="" class="form">
+<input type="text" placeholder="Name..." id="memberName">
+<select  id="planType">
+    <option value="">type</option>
+        <option value="monthly">Month</option>
+        <option value="3months">3 Month</option>
+        <option value="yearly">Year</option>
+    </select>
+<button id="addBtn" type="button">Click</button>
+
+<table id="membersList">
+    <thead>
+        <tr>
+            <th>Name </th>
+            <th>Plan </th>
+            <th>Action</th>
+        </tr>
+    </thead> 
+    <tbody id="tableBody">
+
+    </tbody>
+</table>
+
+
+    </form>
+
+</div>
+
+
+    <script src="app.js"></script>
+</body>
+</html>
